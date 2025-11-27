@@ -4,7 +4,7 @@ project:
   title:        "Compare and Swap 4bit"      # Project title
   author:       "Yair Caicero"      # Your name
   discord:      "camaron15"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "returns the largest and smallest of two 4-bit data"      # One line description of what your project does
+  description:  "returns the maximum and minimum of two 4-bit data"      # One line description of what your project does
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
